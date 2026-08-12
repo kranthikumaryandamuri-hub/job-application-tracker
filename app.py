@@ -21,7 +21,7 @@ st.title("💼 Job Application Tracker")
 
 API_URL = st.sidebar.text_input(
     "Backend API Base URL",
-    value="http://127.0.0.1:8000"
+    value="https://job-application-tracker-4enc.onrender.com"
 )
 
 
